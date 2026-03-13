@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+ENV/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- STM32 / embedded build outputs (common) ---
+Debug/
+Release/
+*.o
+*.a
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.lst
+*.su
+*.i
+*.s
+
+# CubeIDE / STM32CubeMX
+.metadata/
+/.settings/
+*.launch
+*.ioc.bak
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
